@@ -1,1 +1,1 @@
-Welcome to the lmfdb wiki!
+Welcome to the LMFDB wiki!
