@@ -52,9 +52,12 @@ Note: Inside Sage, you might have to update the setuptools first, i.e. ` easy_in
    # install *memcached* (e.g. ` apt-get install memcached `)
    # run the service at 127.0.0.1:11211
 
-= Running =
+Running
+=======
 
 Once everything is setup, ` sage -python website.py --debug ` should do the trick, but there can be some problems running in debug mode, so you might have omit the `--debug`.  Once the server is running, visit http://localhost:37777/
+
+Maybe, you have to suppress loading of your local python libraries: `sage -python -s website.py`
 
 If you use a local MongoDB instance, specify its port:  ` sage  -python website.py --debug --dbport 40000 ` 
 
