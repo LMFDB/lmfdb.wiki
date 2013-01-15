@@ -1,6 +1,7 @@
 #summary basic installation description, cheat sheet for developers
 
-=Installation=
+Installation
+============
 
   * Clone the repository:  `hg clone http://lmfdb.googlecode.com/hg/ lmfdb`
   * Install dependencies, i.e. you need Sage. Inside the Sage environment `sage -sh`:
@@ -37,20 +38,26 @@
 
 Note: Inside Sage, you might have to update the setuptools first, i.e. ` easy_install -U setuptools `
 
-= Optional Parts =
+Optional Parts
+--------------
 
- * *`dirichlet_conrey.pyx`*: 
-    # goto [https://github.com/jwbober/conrey-dirichlet-characters its github page] -- download dirichlet_conrey.pyx and setup.py
-    # run: `sage setup.py install`
-    # if it doesn't compile, update sage's cython and then try again:
-        # `sage -sh`
-        # `easy_install -U cython`
-        # `exit`
+* `dirichlet_conrey.pyx`:
+```
+goto [https://github.com/jwbober/conrey-dirichlet-characters its github page]
+download dirichlet_conrey.pyx and setup.py
+run: `sage setup.py install`
+if it doesn't compile, update sage's cython and then try again:
+    `sage -sh`
+    `easy_install -U cython`
+    `exit`
+```
 
- * *Memcache*:
+* *Memcache*:
+```
    # ` easy_install -U python-memcached` or even better and only possible if you have the dev headers: ` easy_install -U pylibmc `
    # install *memcached* (e.g. ` apt-get install memcached `)
    # run the service at 127.0.0.1:11211
+```
 
 Running
 =======
@@ -61,7 +68,8 @@ Maybe, you have to suppress loading of your local python libraries: `sage -pytho
 
 If you use a local MongoDB instance, specify its port:  ` sage  -python website.py --debug --dbport 40000 ` 
 
-= Sharing Your Work =
+Sharing Your Work
+=================
 
  * Create a clone webpage by [http://code.google.com/p/lmfdb/source/checkout clicking on the Create a Clone button here]. 
  * Push your code to the clone.   (WARNING: This requires that the `_ssl` module built correctly into Sage if you use Sage's hg.)
