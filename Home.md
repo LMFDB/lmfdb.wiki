@@ -1,5 +1,5 @@
 Welcome to the LMFDB wiki!
 
-* [Getting Going](WikiGettingGoing) - how to setup [Sage](http://www.sagemath.org) & co.
-* [DevelopmentGuide](WikiDevelopmentGuide) - how we are organized
-* [Testing](WikiTesting) - how to test
+* [Getting Going](wiki/GettingGoing) - how to setup [Sage](http://www.sagemath.org) & co.
+* [DevelopmentGuide](wiki/DevelopmentGuide) - how we are organized
+* [Testing](wiki/Testing) - how to test
