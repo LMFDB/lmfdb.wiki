@@ -54,9 +54,9 @@ if it doesn't compile, update sage's cython and then try again:
 
 * *Memcache*:
 ```
-   # ` easy_install -U python-memcached` or even better and only possible if you have the dev headers: ` easy_install -U pylibmc `
-   # install *memcached* (e.g. ` apt-get install memcached `)
-   # run the service at 127.0.0.1:11211
+   ` easy_install -U python-memcached` or even better and only possible if you have the dev headers: ` easy_install -U pylibmc `
+   install *memcached* (e.g. ` apt-get install memcached `)
+   run the service at 127.0.0.1:11211
 ```
 
 Running
