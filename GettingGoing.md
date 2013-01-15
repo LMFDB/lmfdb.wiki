@@ -73,4 +73,4 @@ Sharing Your Work
 
  * Create a clone webpage by [clicking on the Create a Clone button here](http://code.google.com/p/lmfdb/source/checkout). 
  * Push your code to the clone.   (WARNING: This requires that the `_ssl` module built correctly into Sage if you use Sage's hg.)
- * Tell the [https://groups.google.com/forum/#!forum/lmdb lmdb mailing list] that you have some new code!
+ * Tell the [lmdb mailing list](https://groups.google.com/forum/#!forum/lmdb) that you have some new code!
