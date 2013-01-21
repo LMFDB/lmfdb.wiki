@@ -62,7 +62,7 @@ if it doesn't compile, update sage's cython and then try again:
 Running
 =======
 
-Once everything is setup, ` sage -python website.py --debug ` should do the trick, but there can be some problems running in debug mode, so you might have omit the `--debug`.  Once the server is running, visit http://localhost:37777/
+Once everything is setup, `sage -python start-lmfdb.py` should do the trick, but there can be some problems running in debug mode, so you might have omit the `--debug` (`--debug` doesn't work right now, but will soon!).  Once the server is running, visit http://localhost:37777/
 
 Maybe, you have to suppress loading of your local python libraries: `sage -python -s website.py`
 
