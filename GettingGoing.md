@@ -5,13 +5,13 @@ Installation
 
   * Clone the repository:  `hg clone http://lmfdb.googlecode.com/hg/ lmfdb`
   * Install dependencies, i.e. you need Sage. Inside the Sage environment `sage -sh`:
-    `
+```
     easy_install -U flask
     easy_install -U flask-login
     easy_install -U pymongo
     easy_install -U flask-markdown
     easy_install -U flask-cache
-    `
+```
   * From the command-line:
     `
     sage -i gap_packages
