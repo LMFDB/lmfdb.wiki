@@ -3,7 +3,7 @@
 Installation
 ============
 
-  * Clone the repository:  `hg clone http://lmfdb.googlecode.com/hg/ lmfdb`
+  * Fork this repository and clone yours.
   * Install dependencies, i.e. you need Sage. Inside the Sage environment `sage -sh`:
 ```
     easy_install -U flask
