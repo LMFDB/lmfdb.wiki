@@ -7,7 +7,8 @@ Installation
 ```
     git init
     git clone git@github.com:LMFDB/lmfdb.git
-``` 
+```
+
   * Install dependencies, i.e. you need Sage. Inside the Sage environment `sage -sh`:
 ```
     easy_install -U flask
@@ -70,13 +71,19 @@ Once everything is setup, `sage -python start-lmfdb.py` should do the trick, but
 
 Maybe, you have to suppress loading of your local python libraries: `sage -python -s start-lmfdb.py`
 
-If you use a local MongoDB instance, specify its port:  ` sage  -python website.py --debug --dbport 40000 ` 
+If you use a local MongoDB instance, specify its port:  ` sage  -python start-lmfdb.py --debug --dbport 40000 ` 
 
 Sharing Your Work
 =================
 
+ * Get a (free) github account if you do not have one already
+ * Login to github
  * Go to `https://github.com/LMFDB/lmfdb` and click on `Fork` in the upper right corner
- * On your machine,
- * Create a clone webpage by [clicking on the Create a Clone button here](http://code.google.com/p/lmfdb/source/checkout). 
- * Push your code to the clone.   (WARNING: This requires that the `_ssl` module built correctly into Sage if you use Sage's hg.)
+ * On your machine, create a new directory and type
+```
+    git init
+    git clone git@github.com:YourGithubUserId/lmfdb.git
+```
+  using your own github user id. 
+ * Push your code to the fork.
  * Tell the [lmdb mailing list](https://groups.google.com/forum/#!forum/lmdb) that you have some new code!
