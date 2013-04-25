@@ -16,6 +16,7 @@ Installation
     easy_install -U pymongo
     easy_install -U flask-markdown
     easy_install -U flask-cache
+    easy_install -U pyyaml
 ```
   * From the command-line:
     `
