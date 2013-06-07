@@ -72,7 +72,15 @@ Once everything is setup, `sage -python start-lmfdb.py` should do the trick, but
 
 Maybe, you have to suppress loading of your local python libraries: `sage -python -s start-lmfdb.py`
 
-If you use a local MongoDB instance, specify its port:  ` sage  -python start-lmfdb.py --debug --dbport 40000 ` 
+If you use a local MongoDB instance, specify its port:  `sage  -python start-lmfdb.py --debug --dbport 40000` 
+
+Troubleshooting
+===============
+
+Sometimes the `pymongo` module is not able to connect to the database.
+It works, if you force it to an earlier version:
+
+    easy_install pymongo=2.4.1
 
 Sharing Your Work
 =================
