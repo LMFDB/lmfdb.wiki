@@ -80,7 +80,7 @@ Troubleshooting
 Sometimes the `pymongo` module is not able to connect to the database.
 It works, if you force it to an earlier version:
 
-    easy_install pymongo=2.4.1
+    easy_install pymongo==2.4.1
 
 Sharing Your Work
 =================
