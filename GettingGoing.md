@@ -64,6 +64,7 @@ either case, rebuild sage afterwards:
 To get plots locally:
 ```
      hg_sage.apply("http://trac.sagemath.org/raw-attachment/ticket/8621/trac8621.patch")
+     hg_sage.apply("http://trac.sagemath.org/raw-attachment/ticket/8621/trac8621_review_rebase.patch")
 ```
 * *Memcache*:
 ```
