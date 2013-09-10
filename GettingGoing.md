@@ -62,9 +62,15 @@ either case, rebuild sage afterwards:
 
 * *Lfunction plots*:
 To get plots locally:
+From within sage
 ```
      hg_sage.apply("http://trac.sagemath.org/raw-attachment/ticket/8621/trac8621.patch")
      hg_sage.apply("http://trac.sagemath.org/raw-attachment/ticket/8621/trac8621_review_rebase.patch")
+
+```
+Then rebuild:
+```
+     sage -b
 ```
 * *Memcache*:
 ```
