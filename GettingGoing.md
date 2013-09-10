@@ -60,6 +60,11 @@ either case, rebuild sage afterwards:
     `sage -b`
 ```
 
+* *Lfunction plots*:
+To get plots locally:
+```
+     hg_sage.apply("http://trac.sagemath.org/raw-attachment/ticket/8621/trac8621.patch")
+```
 * *Memcache*:
 ```
    ` easy_install -U python-memcached` or even better and only possible if you have the dev headers: ` easy_install -U pylibmc `
