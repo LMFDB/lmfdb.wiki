@@ -27,13 +27,13 @@ Installation
     sage -i database_gap 
     `
     
-  * Regarding !MathJax: No longer necessary to install !MathJax, because it is downloaded from their CDN directly! 
-      * old and obsolete info: get [http://www.mathjax.org/download/ the latest release or beta, i.e. v1.1+], extract, and put the resulting !MathJax directory as `lmfdb/static/MathJax` in your lmfdb repo.)
-  * MongoDB: port forward boxen to get full database: 
+  * Regarding !MathJax: No longer necessary to install !MathJax.
+
   `
-  ssh -C -N -L 37010:localhost:37010 [username@]boxen.math.washington.edu
+  ssh -C -N -L 37010:localhost:37010 mongo-user@lmfdb.warwick.ac.uk
   ` 
-  (if "boxen" doesn't work, try "mod")
+  (please send your public SSH key to Harald Schilly, Jonathan Bober or John Cremona to make it work)
+
     * -C for compression of communication
     * -N to not open a remote shell, just a blocking command in the shell (end connection with Ctrl-C)
   If you don't have access to this server, you can temporarily start your own mongodb server and use it locally. There is no data (obviously) but it will work.
