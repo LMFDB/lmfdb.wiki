@@ -1,5 +1,7 @@
 Welcome to the LMFDB wiki!
 
-* [Getting Going](wiki/GettingGoing) - how to setup [Sage](http://www.sagemath.org) & co.
-* [DevelopmentGuide](wiki/DevelopmentGuide) - how we are organized
-* [Testing](wiki/Testing) - how to test
+* [Getting Started](https://github.com/LMFDB/lmfdb/blob/master/GettingStarted.md) - 
+  how to setup [Sage](http://www.sagemath.org) & co.
+* [Development Guide](https://github.com/LMFDB/lmfdb/blob/master/Development.md) - 
+  how we are organized
+* [Testing](https://github.com/LMFDB/lmfdb/blob/master/TestingLmfdb.md) - how to test
