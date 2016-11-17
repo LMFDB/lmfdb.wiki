@@ -8,7 +8,7 @@
 
 # Smaller workshops (up to 6 people)
 ## Scheduled
-* The Sarnak rigidity conjecture, Jan 16 - 20, 2017; http://heilbronn.ac.uk/2016/07/08/the-sarnak-rigidity-conjecture/
+* The Sarnak rigidity conjecture, Jan 16 - 20, 2017; Booker, Lee: http://heilbronn.ac.uk/2016/07/08/the-sarnak-rigidity-conjecture/
 * Genus 3 curves, March 27 - 31, 2017, Bristol.  Booker, Dokchitser, Sijsling, Sutherland
 * Hypergeometric Motives, ICTP summer 2017 (Jones, Roberts, Rodriguez-Vilegas + ?)
 * Iwasawa invariants of elliptic curves (Cremona, Pollack); 12-14 December 2016
