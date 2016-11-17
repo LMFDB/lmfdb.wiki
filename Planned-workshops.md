@@ -16,7 +16,7 @@
 ## Future
 * Weight 1 modular forms and Galois representations (Bober, Booker, Jones, Lee, Roberts, +?);  early 2017 
 * Theta functions and lattices: Haensch, Ehlen, Swisher, Anni. (+?)
-* Mod l Galois Representations (Anni +?)
+* Mod l Galois Representations (Anni, Mascot, P Bruin +?)
 * Zeros of degree 1 and 2 L-functions
 * Hecke characters
 * Eisenstein series
